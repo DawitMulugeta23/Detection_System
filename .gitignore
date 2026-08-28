@@ -1,0 +1,32 @@
+# Environment variables
+.env
+config_local.py
+
+# SSH keys
+*.pem
+*.key
+*.ppk
+
+# Log files
+*.log
+log_state.json
+
+# Blocked IPs
+blocked_ip.txt
+
+# Database files
+threat_database.csv
+
+# Reports
+reports/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
